@@ -1,4 +1,4 @@
-[Кто я](github.com/meiiiok)
+[Кто я](https://github.com/meiiiok/IIIokME/wiki/)
 
 
 
